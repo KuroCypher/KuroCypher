@@ -54,4 +54,4 @@ while(alive){
 
 ⭐ **If my project saved your ass, consider starring the repo.**
 
-**Happy Hacking.**
+**Happy Fucking Niggas🥸.**
