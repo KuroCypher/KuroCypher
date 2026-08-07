@@ -5,7 +5,7 @@ $ whoami
 
 Name      : KuroCypher
 Role      : Open Source Developer
-Status    : Building cool shit.
+Status    : Building cool sht.
 ```
 
 > **If you're here to steal my code...**
@@ -35,7 +35,7 @@ Just code.
 
 Found a bug?
 
-Don't bitch about it.
+Don't b about it.
 
 Open an Issue.
 Submit a Pull Request.
@@ -52,6 +52,6 @@ while(alive){
 }
 ```
 
-⭐ **If my project saved your ass, consider starring the repo.**
+⭐ **If my project saved your s, consider starring the repo.**
 
-**Happy Fucking Niggas🥸.**
+**Happy **
